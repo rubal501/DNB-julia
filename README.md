@@ -112,12 +112,19 @@ julia --project examples/run_bifurcation_ode.jl
 julia --project -e 'using Pkg; Pkg.test()'
 ```
 
-## TODO
-- Consider control and case group
-- Pre processing
-
 Includes:
 
 - Synthetic transition recovery test (expected peak time and module overlap).
 - Bootstrap smoke/shape test (`B=20`).
+
+
+## TODO
+- Consider control and case group
+- Pre processing
+
+## References:
+```
+- Aihara, Kazuyuki, et al. "Dynamical network biomarkers: Theory and applications." Gene 808 (2022): 145997.
+```
+
 
