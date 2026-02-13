@@ -1,6 +1,6 @@
-# DNB.jl (MVP)
+# DNB.jl (Minimal implementation)
 
-MVP Julia implementation of the original multi-sample Dynamical Network Biomarker (DNB) pipeline for longitudinal omics data.
+Julia implementation of the multi-sample Dynamical Network Biomarker (DNB) pipeline for longitudinal omics data.
 
 Internal implementation details are documented in `docs/CODEBASE.md`.
 
@@ -111,6 +111,10 @@ julia --project examples/run_bifurcation_ode.jl
 ```bash
 julia --project -e 'using Pkg; Pkg.test()'
 ```
+
+## TODO
+- Consider control and case group
+- Pre processing
 
 Includes:
 
